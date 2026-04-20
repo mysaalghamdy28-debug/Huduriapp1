@@ -1,0 +1,1 @@
+# GitHub Pages Ready\nUpload contents to a repo and enable Pages from Settings > Pages.

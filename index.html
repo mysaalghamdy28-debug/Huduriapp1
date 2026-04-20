@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal App</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#eef0f3}
+.wrap{max-width:430px;margin:0 auto;min-height:100vh;background:#fff;padding:20px;box-shadow:0 0 20px rgba(0,0,0,.08)}
+.btn{display:block;width:100%;padding:16px;border:0;border-radius:16px;background:#149c92;color:#fff;font-size:20px;margin:12px 0}
+.card{background:#f8fafb;padding:16px;border-radius:16px;margin:12px 0}
+</style></head>
+<body>
+<div class="wrap">
+<h1 style="color:#149c92">حضوري</h1>
+<div class="card">مرحباً عبير العوفي</div>
+<button class="btn" onclick="show('تم تسجيل الحضور بنجاح')">حضور</button>
+<button class="btn" onclick="show('لا توجد تنبيهات حالياً')">الإشعارات</button>
+<button class="btn" onclick="show('لوحة الأداء جاهزة')">لوحة الأداء</button>
+<p id="msg"></p>
+</div>
+<script>
+function show(t){document.getElementById('msg').innerText=t;}
+</script>
+</body></html>
